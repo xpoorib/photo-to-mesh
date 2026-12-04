@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+sample_data/_dbg/
+sample_data/images/
+.photo-to-mesh/
